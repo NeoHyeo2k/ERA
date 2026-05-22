@@ -1,0 +1,7 @@
+streamlit>=1.39,<1.40
+pandas>=2.2,<2.3
+scikit-learn>=1.8,<1.9
+plotly>=5.24,<6
+shap>=0.51,<0.52
+joblib>=1.4,<2
+numpy>=2.0,<3
